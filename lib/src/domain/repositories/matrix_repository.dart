@@ -1,0 +1,1 @@
+abstract class MatrixRepository { List<List<int>> rotateAntiClockwise(List<List<int>> matrix); }
